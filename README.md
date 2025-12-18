@@ -4,9 +4,9 @@ This repository contains course materials and resources for the **Capita selecta
 
 ### Papers and Presentations
 
-- **Martijn Mes' Presentations:** Papers related to anticipatory scheduling, freight selection, approximate dynamic programming, and patient admission planning
+- **Martijn Mes's Presentations:** Papers related to anticipatory scheduling, freight selection, approximate dynamic programming, and patient admission planning
 - **Willem Van Jaarsveld's Presentations:** Papers on deep controlled learning, DRL roadmap, travelling maintainer problem, and spare parts balancing
-- **Zaharah Bukhsh's Presentations** Will be added after the second session.  
+- **Zaharah Bukhsh's Presentations** Slides on neural networks architectures in DRL.
 
 ## DynaPlex
 
