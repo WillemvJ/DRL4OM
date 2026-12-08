@@ -19,7 +19,7 @@ Documentation with tutorials and examples: [dynaplex.github.io/DynaPlex](https:/
 
 ## Course Information
 
-**Date:** 3 & 17 December 2025, 25 February 2026  
+**Date:** 2 & 16 December 2026; closing session: date to be announced  
 **Time:** 10.00 – 16.00 h.  
 **Location:** Utrecht  
 **Lecturers:**
