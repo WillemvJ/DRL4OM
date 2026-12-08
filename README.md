@@ -6,17 +6,16 @@ This repository contains course materials and resources for the **Capita selecta
 
 - **Martijn Mes's Presentations:** Papers related to anticipatory scheduling, freight selection, approximate dynamic programming, and patient admission planning
 - **Willem Van Jaarsveld's Presentations:** Papers on deep controlled learning, DRL roadmap, travelling maintainer problem, and spare parts balancing
-- **Zaharah Bukhsh's Presentations** Slides on neural networks architectures in DRL.
 
 ## DynaPlex
 
-In the course, we briefly discussed DynaPlex. The 1.0 version (define MDP in c++) can be found here:
+We recommend DynaPlex for the assignment, especially if you have not started implementing yet. You write the model in Python:
 
-[DynaPlex GitHub Repository](https://github.com/dynaPlex/dynaplex/)
+```
+pip install dynaplex
+```
 
-The API for the 2.0 version is complete - the software itself is being finalized. If you want a reference on how to define an MDP in python you can take a look here:
-
-[DynaPlex Python MDP Tutorial](https://dynaplex-docs.readthedocs.io/en/latest/tutorial/airplane_mdp_python_code.html)
+Documentation with tutorials and examples: [dynaplex.github.io/DynaPlex](https://dynaplex.github.io/DynaPlex/latest/)
 
 ## Course Information
 
