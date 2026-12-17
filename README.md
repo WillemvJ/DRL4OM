@@ -19,7 +19,7 @@ This repository contains course materials and resources for the **Capita selecta
 - [Multi-dimensional actions: the supply chain game](wvj_multi_dimensional_actions.pdf) (Willem van Jaarsveld)
 - [Graph neural networks](zb_graph_neural_networks.pdf) (Zaharah Bukhsh)
 
-The slides on algorithms and DynaPlex also contain the supply chain game (from page 108). We skipped that part on 2 December; use the slides of 16 December instead, which are more complete.
+The lost sales code in DynaPlex and the supply chain game are in the slides of 16 December.
 
 ## DynaPlex
 
