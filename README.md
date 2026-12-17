@@ -32,8 +32,8 @@ pip install dynaplex
 Documentation with tutorials and examples: [dynaplex.github.io/DynaPlex](https://dynaplex.github.io/DynaPlex/latest/)
 
 Two complete examples, each with a model, a benchmark and a trained neural network:
-- [The supply chain game](https://github.com/DynaPlex/Example-SC-Game): decisions that consist of several parts (from the session on 16 December)
 - [Vehicle routing on a grid](https://github.com/DynaPlex/example-nn-architectures): three neural network architectures for the same problem
+- [The supply chain game](https://github.com/DynaPlex/Example-SC-Game): decisions that consist of several parts (from the session on 16 December)
 
 ## Course Information
 
