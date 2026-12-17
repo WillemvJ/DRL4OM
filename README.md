@@ -7,6 +7,20 @@ This repository contains course materials and resources for the **Capita selecta
 - **Martijn Mes's Presentations:** Papers related to anticipatory scheduling, freight selection, approximate dynamic programming, and patient admission planning
 - **Willem Van Jaarsveld's Presentations:** Papers on deep controlled learning, DRL roadmap, travelling maintainer problem, and spare parts balancing
 
+### Slides
+
+**2 December**
+- [Why deep reinforcement learning](wvj_why_drl.pdf) (Willem van Jaarsveld)
+- [Introduction to ADP and RL](mm_IntroductionADPandRL-v20261202.pdf) (Martijn Mes)
+- [Algorithms and DynaPlex](wvj_algorithms_and_dynaplex.pdf) (Willem van Jaarsveld)
+
+**16 December**
+- [State spaces, and an MDP in code](wvj_state_spaces_and_mdp_in_code.pdf) (Willem van Jaarsveld)
+- [Multi-dimensional actions: the supply chain game](wvj_multi_dimensional_actions.pdf) (Willem van Jaarsveld)
+- [Graph neural networks](zb_graph_neural_networks.pdf) (Zaharah Bukhsh)
+
+The slides on algorithms and DynaPlex also contain the supply chain game (from page 108). We skipped that part on 2 December; use the slides of 16 December instead, which are more complete.
+
 ## DynaPlex
 
 We recommend DynaPlex for the assignment, especially if you have not started implementing yet. You write the model in Python:
@@ -16,6 +30,10 @@ pip install dynaplex
 ```
 
 Documentation with tutorials and examples: [dynaplex.github.io/DynaPlex](https://dynaplex.github.io/DynaPlex/latest/)
+
+Two complete examples, each with a model, a benchmark and a trained neural network:
+- [The supply chain game](https://github.com/DynaPlex/Example-SC-Game): decisions that consist of several parts (from the session on 16 December)
+- [Vehicle routing on a grid](https://github.com/DynaPlex/example-nn-architectures): three neural network architectures for the same problem
 
 ## Course Information
 
